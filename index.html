@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Mr. Alok Srivastav</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .page {
+      display: none;
+      padding: 40px 20px;
+      min-height: 100vh;
+      animation: fadeIn 0.5s ease-in-out;
+      position: relative;
+      z-index: 1;
+    }
+
+    .active {
+      display: block;
+    }
+
+    /* 🎥 Home Page with video background */
+    #homePage {
+      background: black;
+      overflow: hidden;
+    }
+
+    #atomVideo {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .homeContent {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding-top: 100px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    #homePage h1 {
+      font-size: 2.5rem;
+      text-shadow: 0 0 15px #00e6e6;
+      margin-bottom: 20px;
+    }
+
+    #homePage p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      color: #c1f7ff;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      background-color: #00c6ff;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 0 10px #00c6ff, 0 0 20px #0088ff;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background-color: #0088ff;
+      color: #fff;
+    }
+
+    /* Other Pages Styling */
+    #easyPage {
+      background: linear-gradient(135deg, #1b1b1b, #2c3e50);
+      color: #f1c40f;
+    }
+
+    #easyResultsPage {
+      background: radial-gradient(circle at bottom, #111, #444);
+      color: #f39c12;
+    }
+
+    #mediumPage {
+      background: linear-gradient(135deg, #2c3e50, #000000);
+      color: #00ff99;
+    }
+
+    #mediumResultsPage {
+      background: radial-gradient(circle at top right, #0f0f0f, #2f2f2f);
+      color: #00ffcc;
+    }
+
+    #hardPage {
+      background: linear-gradient(135deg, #1a1a1a, #3b3b98);
+      color: #e74c3c;
+    }
+
+    #hardResultsPage {
+      background: radial-gradient(circle at center, #1e1e1e, #5d26c1);
+      color: #ff7675;
+    }
+
+    #extremePage {
+      background: linear-gradient(135deg, #141e30, #243b55);
+      color: #ff6348;
+    }
+
+    #extremeResultsPage {
+      background: linear-gradient(120deg, #1c1c1c, #3c3c3c);
+      color: #ff9f43;
+    }
+
+    #appreciationPage {
+      background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+      color: #82ccdd;
+    }
+
+    h1, h2 {
+      text-shadow: 0 0 10px rgba(255,255,255,0.4);
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .question {
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 15px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 500px;
+      margin: 20px auto;
+      text-align: left;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    }
+
+    input[type="radio"] {
+      margin-right: 10px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  
+  </style>
+</head>
+<body>
+
+<!-- 🎉 Home Page -->
+<div id="homePage" class="page active">
+  <video autoplay loop muted playsinline id="atomVideo">
+    <source src="electron.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+  <audio autoplay src="happy-birthday-254480.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+  <div class="homeContent">
+    <h1>🎉 Congratulations Mr. Alok Srivastav on Your Birthday! 🎂</h1>
+    <p>We are so proud to have you as our Chemistry Teacher!</p>
+    <button onclick="goToPage('easy')">Move to Next Page</button>
+  </div>
+</div>
+
+<!-- 🧪 Easy Page -->
+<div id="easyPage" class="page">
+  <h2>🧪 Easy Level Questions</h2>
+  <form id="easyQuiz">
+    <div class="question">
+      <p>1. What is H₂O?</p>
+      <input type="radio" name="q1" value="correct"> Water<br>
+      <input type="radio" name="q1" value="wrong"> Oxygen<br>
+    </div>
+    <div class="question">
+      <p>2. What is the symbol for Sodium?</p>
+      <input type="radio" name="q2" value="correct"> Na<br>
+      <input type="radio" name="q2" value="wrong"> So<br>
+    </div>
+    <div class="question">
+      <p>3. Which gas do plants absorb?</p>
+      <input type="radio" name="q3" value="correct"> Carbon Dioxide<br>
+      <input type="radio" name="q3" value="wrong"> Oxygen<br>
+    </div>
+    <div class="question">
+      <p>4. What is the pH of pure water?</p>
+      <input type="radio" name="q4" value="correct"> 7<br>
+      <input type="radio" name="q4" value="wrong"> 10<br>
+    </div>
+    <div class="question">
+      <p>5. What is the chemical symbol of Iron?</p>
+      <input type="radio" name="q5" value="correct"> Fe<br>
+      <input type="radio" name="q5" value="wrong"> Ir<br>
+    </div>
+    <button type="button" onclick="submitQuiz('easy')">Submit</button>
+  </form>
+</div>
+
+<!-- 📊 Easy Results -->
+<div id="easyResultsPage" class="page">
+  <h2>📊 Easy Level Results</h2>
+  <p id="easyResults"></p>
+  <button onclick="goToPage('medium')">Move to Next Level</button>
+</div>
+
+<!-- 🔬 Medium Page -->
+<div id="mediumPage" class="page">
+  <h2>🔬 Medium Level Questions</h2>
+  <form id="mediumQuiz">
+    <div class="question">
+      <p>1. What is the atomic number of Carbon?</p>
+      <input type="radio" name="q1" value="correct"> 6<br>
+      <input type="radio" name="q1" value="wrong"> 12<br>
+    </div>
+    <div class="question">
+      <p>2. What is the formula of Sulfuric Acid?</p>
+      <input type="radio" name="q2" value="correct"> H₂SO₄<br>
+      <input type="radio" name="q2" value="wrong"> HCl<br>
+    </div>
+    <div class="question">
+      <p>3. Which element has the highest electronegativity?</p>
+      <input type="radio" name="q3" value="correct"> Fluorine<br>
+      <input type="radio" name="q3" value="wrong"> Oxygen<br>
+    </div>
+    <div class="question">
+      <p>4. What type of bond is in NaCl?</p>
+      <input type="radio" name="q4" value="correct"> Ionic<br>
+      <input type="radio" name="q4" value="wrong"> Covalent<br>
+    </div>
+    <div class="question">
+      <p>5. What is Avogadro's number?</p>
+      <input type="radio" name="q5" value="correct"> 6.022×10²³<br>
+      <input type="radio" name="q5" value="wrong"> 3.14<br>
+    </div>
+    <button type="button" onclick="submitQuiz('medium')">Submit</button>
+  </form>
+</div>
+
+<!-- 📊 Medium Results -->
+<div id="mediumResultsPage" class="page">
+  <h2>📊 Medium Level Results</h2>
+  <p id="mediumResults"></p>
+  <button onclick="goToPage('hard')">Move to Next Level</button>
+</div>
+
+<!-- ⚗️ Hard Page -->
+<div id="hardPage" class="page">
+  <h2>⚗️ Hard Level Questions</h2>
+  <form id="hardQuiz">
+    <div class="question">
+      <p>1. Who is the father of the periodic table?</p>
+      <input type="radio" name="q1" value="correct"> Mendeleev<br>
+      <input type="radio" name="q1" value="wrong"> Rutherford<br>
+    </div>
+    <div class="question">
+      <p>2. What is the oxidation state of Oxygen in H₂O₂?</p>
+      <input type="radio" name="q2" value="correct"> -1<br>
+      <input type="radio" name="q2" value="wrong"> -2<br>
+    </div>
+    <div class="question">
+      <p>3. What is the hybridization of carbon in methane?</p>
+      <input type="radio" name="q3" value="correct"> sp³<br>
+      <input type="radio" name="q3" value="wrong"> sp²<br>
+    </div>
+    <div class="question">
+      <p>4. Which element has the atomic number 26?</p>
+      <input type="radio" name="q4" value="correct"> Iron<br>
+      <input type="radio" name="q4" value="wrong"> Zinc<br>
+    </div>
+    <div class="question">
+      <p>5. What is the pH of a strong acid?</p>
+      <input type="radio" name="q5" value="correct"> Less than 3<br>
+      <input type="radio" name="q5" value="wrong"> More than 7<br>
+    </div>
+    <button type="button" onclick="submitQuiz('hard')">Submit</button>
+  </form>
+</div>
+
+<!-- 📊 Hard Results -->
+<div id="hardResultsPage" class="page">
+  <h2>📊 Hard Level Results</h2>
+  <p id="hardResults"></p>
+  <button onclick="goToPage('extreme')">Move to Next Level</button>
+</div>
+
+<!-- 🔥 Extreme Page -->
+<div id="extremePage" class="page">
+  <h2>🔥 Extreme Level Questions</h2>
+  <form id="extremeQuiz">
+    <div class="question">
+      <p>1. Which orbital has the highest energy in ground state?</p>
+      <input type="radio" name="q1" value="correct"> 4f<br>
+      <input type="radio" name="q1" value="wrong"> 3d<br>
+    </div>
+    <div class="question">
+      <p>2. Which quantum number defines shape of orbital?</p>
+      <input type="radio" name="q2" value="correct"> Azimuthal<br>
+      <input type="radio" name="q2" value="wrong"> Principal<br>
+    </div>
+    <div class="question">
+      <p>3. Gibbs free energy equation is?</p>
+      <input type="radio" name="q3" value="correct"> ΔG = ΔH - TΔS<br>
+      <input type="radio" name="q3" value="wrong"> PV=nRT<br>
+    </div>
+    <div class="question">
+      <p>4. Which scientist proposed uncertainty principle?</p>
+      <input type="radio" name="q4" value="correct"> Heisenberg<br>
+      <input type="radio" name="q4" value="wrong"> Bohr<br>
+    </div>
+    <div class="question">
+      <p>5. What is the unit of rate constant for 1st order?</p>
+      <input type="radio" name="q5" value="correct"> s⁻¹<br>
+      <input type="radio" name="q5" value="wrong"> mol⁻¹·L·s⁻¹<br>
+    </div>
+    <button type="button" onclick="submitQuiz('extreme')">Submit</button>
+  </form>
+</div>
+
+<!-- 📊 Extreme Results -->
+<div id="extremeResultsPage" class="page">
+  <h2>📊 Extreme Level Results</h2>
+  <p id="extremeResults"></p>
+  <button onclick="goToPage('appreciation')">Continue</button>
+</div>
+
+<!-- 🎓 Appreciation Page -->
+<div id="appreciationPage" class="page">
+  <h1>🎓 That's Why We Call You Our Chemistry Teacher!</h1>
+  <p>Mr. Alok Srivastav, Sir Rutherford and all the great chemists would be proud of you.<br>
+    We are honored and grateful to be your students.</p>
+  <button onclick="goToPage('home')">Back to Home</button>
+</div>
+
+<script>
+  function goToPage(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(page + 'Page').classList.add('active');
+  }
+
+  function submitQuiz(level) {
+    const form = document.getElementById(level + 'Quiz');
+    const result = Array.from(form.querySelectorAll('input[type="radio"]:checked'))
+      .filter(input => input.value === 'correct').length;
+    const total = 5;
+    document.getElementById(level + 'Results').innerText = 
+      `You got ${result} out of ${total} correct.`;
+    goToPage(level + 'Results');
+  }
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Mr. Alok Srivastav</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .page {
+      display: none;
+      padding: 40px 20px;
+      min-height: 100vh;
+      animation: fadeIn 0.5s ease-in-out;
+      position: relative;
+      z-index: 1;
+    }
+
+    .active { display: block; }
+
+    #homePage {
+      background: black;
+      overflow: hidden;
+    }
+
+    #atomVideo {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .homeContent {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding-top: 100px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    #homePage h1 {
+      font-size: 2.5rem;
+      text-shadow: 0 0 15px #00e6e6;
+      margin-bottom: 20px;
+    }
+
+    #homePage p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      color: #c1f7ff;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      background-color: #00c6ff;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 0 10px #00c6ff, 0 0 20px #0088ff;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background-color: #0088ff;
+      color: #fff;
+    }
+
+    #easyPage {
+      background: linear-gradient(135deg, #1b1b1b, #2c3e50);
+      color: #f1c40f;
+    }
+
+    #easyResultsPage {
+      background: radial-gradient(circle at bottom, #111, #444);
+      color: #f39c12;
+    }
+
+    #mediumPage {
+      background: linear-gradient(135deg, #2c3e50, #000000);
+      color: #00ff99;
+    }
+
+    #mediumResultsPage {
+      background: radial-gradient(circle at top right, #0f0f0f, #2f2f2f);
+      color: #00ffcc;
+    }
+
+    #hardPage {
+      background: linear-gradient(135deg, #1a1a1a, #3b3b98);
+      color: #e74c3c;
+    }
+
+    #hardResultsPage {
+      background: radial-gradient(circle at center, #1e1e1e, #5d26c1);
+      color: #ff7675;
+    }
+
+    #extremePage {
+      background: linear-gradient(135deg, #141e30, #243b55);
+      color: #ff6348;
+    }
+
+    #extremeResultsPage {
+      background: linear-gradient(120deg, #1c1c1c, #3c3c3c);
+      color: #ff9f43;
+    }
+
+    #appreciationPage {
+      background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+      color: #82ccdd;
+      text-align: center;
+    }
+
+    h1, h2 {
+      text-shadow: 0 0 10px rgba(255,255,255,0.4);
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .question {
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 15px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 500px;
+      margin: 20px auto;
+      text-align: left;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    }
+
+    input[type="radio"] {
+      margin-right: 10px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 480px) {
+      #homePage h1 { font-size: 1.3rem; }
+      #homePage p { font-size: 0.95rem; padding: 0 10px; }
+      .homeContent { padding-top: 80px; }
+      button { font-size: 14px; padding: 10px 20px; }
+    }
+
+    @media (min-width: 481px) and (max-width: 767px) {
+      #homePage h1 { font-size: 1.8rem; }
+      #homePage p { font-size: 1.1rem; }
+      button { font-size: 15px; padding: 11px 22px; }
+    }
+
+    @media (min-width: 768px) {
+      #homePage h1 { font-size: 2.5rem; }
+      #homePage p { font-size: 1.2rem; }
+      button { font-size: 16px; padding: 12px 25px; }
+    }
+
+    #appreciationPage img {
+      max-width: 90%;
+      height: auto;
+      margin-top: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+<!-- 🎉 Home Page -->
+<div id="homePage" class="page active">
+  <video autoplay loop muted playsinline id="atomVideo">
+    <source src="electron.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+  <div class="homeContent">
+    <h1>🎉 Congratulations Mr. Alok Srivastav on Your Birthday! 🎂</h1>
+    <p>We are so proud to have you as our Chemistry Teacher!</p>
+    <button onclick="goToPage('easy')">Move to Next Page</button>
+  </div>
+</div>
+
+<!-- Easy Quiz Page -->
+<div id="easyPage" class="page">
+  <h2>🧪 Easy Level Questions</h2>
+  <form id="easyQuiz">
+    <div class="question"><p>1. What is H₂O?</p><input type="radio" name="q1" value="correct"> Water<br><input type="radio" name="q1" value="wrong"> Oxygen</div>
+    <div class="question"><p>2. What is the symbol for Sodium?</p><input type="radio" name="q2" value="correct"> Na<br><input type="radio" name="q2" value="wrong"> So</div>
+    <div class="question"><p>3. Which gas do plants absorb?</p><input type="radio" name="q3" value="correct"> Carbon Dioxide<br><input type="radio" name="q3" value="wrong"> Oxygen</div>
+    <div class="question"><p>4. What is the pH of pure water?</p><input type="radio" name="q4" value="correct"> 7<br><input type="radio" name="q4" value="wrong"> 10</div>
+    <div class="question"><p>5. What is the chemical symbol of Iron?</p><input type="radio" name="q5" value="correct"> Fe<br><input type="radio" name="q5" value="wrong"> Ir</div>
+    <button type="button" onclick="submitQuiz('easy')">Submit</button>
+  </form>
+</div>
+
+<!-- Easy Results -->
+<div id="easyResultsPage" class="page">
+  <h2>📊 Easy Level Results</h2>
+  <p id="easyResults"></p>
+  <button onclick="goToPage('medium')">Move to Next Level</button>
+</div>
+
+<!-- Medium Quiz Page -->
+<div id="mediumPage" class="page">
+  <h2>🔬 Medium Level Questions</h2>
+  <form id="mediumQuiz">
+    <div class="question"><p>1. What is the atomic number of Carbon?</p><input type="radio" name="q1" value="correct"> 6<br><input type="radio" name="q1" value="wrong"> 12</div>
+    <div class="question"><p>2. What is the formula of Sulfuric Acid?</p><input type="radio" name="q2" value="correct"> H₂SO₄<br><input type="radio" name="q2" value="wrong"> HCl</div>
+    <div class="question"><p>3. Which element has the highest electronegativity?</p><input type="radio" name="q3" value="correct"> Fluorine<br><input type="radio" name="q3" value="wrong"> Oxygen</div>
+    <div class="question"><p>4. What type of bond is in NaCl?</p><input type="radio" name="q4" value="correct"> Ionic<br><input type="radio" name="q4" value="wrong"> Covalent</div>
+    <div class="question"><p>5. What is Avogadro's number?</p><input type="radio" name="q5" value="correct"> 6.022×10²³<br><input type="radio" name="q5" value="wrong"> 3.14</div>
+    <button type="button" onclick="submitQuiz('medium')">Submit</button>
+  </form>
+</div>
+
+<!-- Medium Results -->
+<div id="mediumResultsPage" class="page">
+  <h2>📊 Medium Level Results</h2>
+  <p id="mediumResults"></p>
+  <button onclick="goToPage('hard')">Move to Next Level</button>
+</div>
+
+<!-- Hard Quiz Page -->
+<div id="hardPage" class="page">
+  <h2>⚗️ Hard Level Questions</h2>
+  <form id="hardQuiz">
+    <div class="question"><p>1. Who is the father of the periodic table?</p><input type="radio" name="q1" value="correct"> Mendeleev<br><input type="radio" name="q1" value="wrong"> Rutherford</div>
+    <div class="question"><p>2. What is the oxidation state of Oxygen in H₂O₂?</p><input type="radio" name="q2" value="correct"> -1<br><input type="radio" name="q2" value="wrong"> -2</div>
+    <div class="question"><p>3. What is the hybridization of carbon in methane?</p><input type="radio" name="q3" value="correct"> sp³<br><input type="radio" name="q3" value="wrong"> sp²</div>
+    <div class="question"><p>4. Which element has the atomic number 26?</p><input type="radio" name="q4" value="correct"> Iron<br><input type="radio" name="q4" value="wrong"> Zinc</div>
+    <div class="question"><p>5. What is the pH of a strong acid?</p><input type="radio" name="q5" value="correct"> Less than 3<br><input type="radio" name="q5" value="wrong"> More than 7</div>
+    <button type="button" onclick="submitQuiz('hard')">Submit</button>
+  </form>
+</div>
+
+<!-- Hard Results -->
+<div id="hardResultsPage" class="page">
+  <h2>📊 Hard Level Results</h2>
+  <p id="hardResults"></p>
+  <button onclick="goToPage('extreme')">Move to Next Level</button>
+</div>
+
+<!-- Extreme Quiz Page -->
+<div id="extremePage" class="page">
+  <h2>🔥 Extreme Level Questions</h2>
+  <form id="extremeQuiz">
+    <div class="question"><p>1. Which orbital has the highest energy in ground state?</p><input type="radio" name="q1" value="correct"> 4f<br><input type="radio" name="q1" value="wrong"> 3d</div>
+    <div class="question"><p>2. Which quantum number defines shape of orbital?</p><input type="radio" name="q2" value="correct"> Azimuthal<br><input type="radio" name="q2" value="wrong"> Principal</div>
+    <div class="question"><p>3. Gibbs free energy equation is?</p><input type="radio" name="q3" value="correct"> ΔG = ΔH - TΔS<br><input type="radio" name="q3" value="wrong"> PV=nRT</div>
+    <div class="question"><p>4. Which scientist proposed uncertainty principle?</p><input type="radio" name="q4" value="correct"> Heisenberg<br><input type="radio" name="q4" value="wrong"> Bohr</div>
+    <div class="question"><p>5. What is the unit of rate constant for 1st order?</p><input type="radio" name="q5" value="correct"> s⁻¹<br><input type="radio" name="q5" value="wrong"> mol⁻¹·L·s⁻¹</div>
+    <button type="button" onclick="submitQuiz('extreme')">Submit</button>
+  </form>
+</div>
+
+<!-- Extreme Results -->
+<div id="extremeResultsPage" class="page">
+  <h2>📊 Extreme Level Results</h2>
+  <p id="extremeResults"></p>
+  <button onclick="goToPage('appreciation')">Continue</button>
+</div>
+
+<!-- 🎓 Appreciation Page with Photo -->
+<div id="appreciationPage" class="page">
+  <h1>🎓 That's Why We Call You Our Chemistry Teacher!</h1>
+  <p>Mr. Alok Srivastav, Sir Rutherford and all the great chemists would be proud of you.<br>We are honored and grateful to be your students.</p>
+  <img src="alok.jpg" alt="Mr. Alok Srivastav">
+  <br><br>
+  <button onclick="goToPage('home')">Back to Home</button>
+</div>
+
+<script>
+  function goToPage(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(page + 'Page').classList.add('active');
+  }
+
+  function submitQuiz(level) {
+    const form = document.getElementById(level + 'Quiz');
+    const result = Array.from(form.querySelectorAll('input[type="radio"]:checked'))
+      .filter(input => input.value === 'correct').length;
+    const total = 5;
+    document.getElementById(level + 'Results').innerText =
+      `You got ${result} out of ${total} correct.`;
+    goToPage(level + 'Results');
+  }
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Mr. Alok Srivastav</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .page {
+      display: none;
+      padding: 40px 20px;
+      min-height: 100vh;
+      animation: fadeIn 0.5s ease-in-out;
+      position: relative;
+      z-index: 1;
+    }
+
+    .active {
+      display: block;
+    }
+
+    /* 🎥 Home Page with video background */
+    #homePage {
+      background: black;
+      overflow: hidden;
+    }
+
+    #atomVideo {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .homeContent {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding-top: 100px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    #homePage h1 {
+      font-size: 2.5rem;
+      text-shadow: 0 0 15px #00e6e6;
+      margin-bottom: 20px;
+    }
+
+    #homePage p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      color: #c1f7ff;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      background-color: #00c6ff;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 0 10px #00c6ff, 0 0 20px #0088ff;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background-color: #0088ff;
+      color: #fff;
+    }
+
+    /* Other Pages Styling */
+    #easyPage {
+      background: linear-gradient(135deg, #1b1b1b, #2c3e50);
+      color: #f1c40f;
+    }
+
+    #easyResultsPage {
+      background: radial-gradient(circle at bottom, #111, #444);
+      color: #f39c12;
+    }
+
+    #mediumPage {
+      background: linear-gradient(135deg, #2c3e50, #000000);
+      color: #00ff99;
+    }
+
+    #mediumResultsPage {
+      background: radial-gradient(circle at top right, #0f0f0f, #2f2f2f);
+      color: #00ffcc;
+    }
+
+    #hardPage {
+      background: linear-gradient(135deg, #1a1a1a, #3b3b98);
+      color: #e74c3c;
+    }
+
+    #hardResultsPage {
+      background: radial-gradient(circle at center, #1e1e1e, #5d26c1);
+      color: #ff7675;
+    }
+
+    #extremePage {
+      background: linear-gradient(135deg, #141e30, #243b55);
+      color: #ff6348;
+    }
+
+    #extremeResultsPage {
+      background: linear-gradient(120deg, #1c1c1c, #3c3c3c);
+      color: #ff9f43;
+    }
+
+    #appreciationPage {
+      background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+      color: #82ccdd;
+    }
+
+    h1, h2 {
+      text-shadow: 0 0 10px rgba(255,255,255,0.4);
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .question {
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 15px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 500px;
+      margin: 20px auto;
+      text-align: left;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    }
+
+    input[type="radio"] {
+      margin-right: 10px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  /* 🌐 Responsive Design */
+@media (max-width: 480px) {
+  #homePage h1 {
+    font-size: 1.3rem;
+  }
+
+  #homePage p {
+    font-size: 0.95rem;
+    padding: 0 10px;
+  }
+
+  .homeContent {
+    padding-top: 80px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 767px) {
+  #homePage h1 {
+    font-size: 1.8rem;
+  }
+
+  #homePage p {
+    font-size: 1.1rem;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 11px 22px;
+  }
+}
+
+@media (min-width: 768px) {
+  #homePage h1 {
+    font-size: 2.5rem;
+  }
+
+  #homePage p {
+    font-size: 1.2rem;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 12px 25px;
+  }
+}
+  </style>
+</head>
+<body>
+
+<!-- 🎉 Home Page -->
+<div id="homePage" class="page active">
+  <video autoplay loop muted playsinline id="atomVideo">
+    <source src="electron.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+  <div class="homeContent">
+    <h1>🎉 Congratulations Mr. Alok Srivastav on Your Birthday! 🎂</h1>
+    <p>We are so proud to have you as our Chemistry Teacher!</p>
+    <button onclick="goToPage('easy')">Move to Next Page</button>
+  </div>
+</div>
+
+<!-- 🧪 Easy Page -->
+<div id="easyPage" class="page">
+  <h2>🧪 Easy Level Questions</h2>
+  <form id="easyQuiz">
+    <div class="question">
+      <p>1. What is H₂O?</p>
+      <input type="radio" name="q1" value="correct"> Water<br>
+      <input type="radio" name="q1" value="wrong"> Oxygen<br>
+    </div>
+    <div class="question">
+      <p>2. What is the symbol for Sodium?</p>
+      <input type="radio" name="q2" value="correct"> Na<br>
+      <input type="radio" name="q2" value="wrong"> So<br>
+    </div>
+    <div class="question">
+      <p>3. Which gas do plants absorb?</p>
+      <input type="radio" name="q3" value="correct"> Carbon Dioxide<br>
+      <input type="radio" name="q3" value="wrong"> Oxygen<br>
+    </div>
+    <div class="question">
+      <p>4. What is the pH of pure water?</p>
+      <input type="radio" name="q4" value="correct"> 7<br>
+      <input type="radio" name="q4" value="wrong"> 10<br>
+    </div>
+    <div class="question">
+      <p>5. What is the chemical symbol of Iron?</p>
+      <input type="radio" name="q5" value="correct"> Fe<br>
+      <input type="radio" name="q5" value="wrong"> Ir<br>
+    </div>
+    <button type="button" onclick="submitQuiz('easy')">Submit</button>
+  </form>
+</div>
+
+<!-- 📊 Easy Results -->
+<div id="easyResultsPage" class="page">
+  <h2>📊 Easy Level Results</h2>
+  <p id="easyResults"></p>
+  <button onclick="goToPage('medium')">Move to Next Level</button>
+</div>
+
+<!-- 🔬 Medium Page -->
+<div id="mediumPage" class="page">
+  <h2>🔬 Medium Level Questions</h2>
+  <form id="mediumQuiz">
+    <div class="question">
+      <p>1. What is the atomic number of Carbon?</p>
+      <input type="radio" name="q1" value="correct"> 6<br>
+      <input type="radio" name="q1" value="wrong"> 12<br>
+    </div>
+    <div class="question">
+      <p>2. What is the formula of Sulfuric Acid?</p>
+      <input type="radio" name="q2" value="correct"> H₂SO₄<br>
+      <input type="radio" name="q2" value="wrong"> HCl<br>
+    </div>
+    <div class="question">
+      <p>3. Which element has the highest electronegativity?</p>
+      <input type="radio" name="q3" value="correct"> Fluorine<br>
+      <input type="radio" name="q3" value="wrong"> Oxygen<br>
+    </div>
+    <div class="question">
+      <p>4. What type of bond is in NaCl?</p>
+      <input type="radio" name="q4" value="correct"> Ionic<br>
+      <input type="radio" name="q4" value="wrong"> Covalent<br>
+    </div>
+    <div class="question">
+      <p>5. What is Avogadro's number?</p>
+      <input type="radio" name="q5" value="correct"> 6.022×10²³<br>
+      <input type="radio" name="q5" value="wrong"> 3.14<br>
+    </div>
+    <button type="button" onclick="submitQuiz('medium')">Submit</button>
+  </form>
+</div>
+
+<!-- 📊 Medium Results -->
+<div id="mediumResultsPage" class="page">
+  <h2>📊 Medium Level Results</h2>
+  <p id="mediumResults"></p>
+  <button onclick="goToPage('hard')">Move to Next Level</button>
+</div>
+
+<!-- ⚗️ Hard Page -->
+<div id="hardPage" class="page">
+  <h2>⚗️ Hard Level Questions</h2>
+  <form id="hardQuiz">
+    <div class="question">
+      <p>1. Who is the father of the periodic table?</p>
+      <input type="radio" name="q1" value="correct"> Mendeleev<br>
+      <input type="radio" name="q1" value="wrong"> Rutherford<br>
+    </div>
+    <div class="question">
+      <p>2. What is the oxidation state of Oxygen in H₂O₂?</p>
+      <input type="radio" name="q2" value="correct"> -1<br>
+      <input type="radio" name="q2" value="wrong"> -2<br>
+    </div>
+    <div class="question">
+      <p>3. What is the hybridization of carbon in methane?</p>
+      <input type="radio" name="q3" value="correct"> sp³<br>
+      <input type="radio" name="q3" value="wrong"> sp²<br>
+    </div>
+    <div class="question">
+      <p>4. Which element has the atomic number 26?</p>
+      <input type="radio" name="q4" value="correct"> Iron<br>
+      <input type="radio" name="q4" value="wrong"> Zinc<br>
+    </div>
+    <div class="question">
+      <p>5. What is the pH of a strong acid?</p>
+      <input type="radio" name="q5" value="correct"> Less than 3<br>
+      <input type="radio" name="q5" value="wrong"> More than 7<br>
+    </div>
+    <button type="button" onclick="submitQuiz('hard')">Submit</button>
+  </form>
+</div>
+
+<!-- 📊 Hard Results -->
+<div id="hardResultsPage" class="page">
+  <h2>📊 Hard Level Results</h2>
+  <p id="hardResults"></p>
+  <button onclick="goToPage('extreme')">Move to Next Level</button>
+</div>
+
+<!-- 🔥 Extreme Page -->
+<div id="extremePage" class="page">
+  <h2>🔥 Extreme Level Questions</h2>
+  <form id="extremeQuiz">
+    <div class="question">
+      <p>1. Which orbital has the highest energy in ground state?</p>
+      <input type="radio" name="q1" value="correct"> 4f<br>
+      <input type="radio" name="q1" value="wrong"> 3d<br>
+    </div>
+    <div class="question">
+      <p>2. Which quantum number defines shape of orbital?</p>
+      <input type="radio" name="q2" value="correct"> Azimuthal<br>
+      <input type="radio" name="q2" value="wrong"> Principal<br>
+    </div>
+    <div class="question">
+      <p>3. Gibbs free energy equation is?</p>
+      <input type="radio" name="q3" value="correct"> ΔG = ΔH - TΔS<br>
+      <input type="radio" name="q3" value="wrong"> PV=nRT<br>
+    </div>
+    <div class="question">
+      <p>4. Which scientist proposed uncertainty principle?</p>
+      <input type="radio" name="q4" value="correct"> Heisenberg<br>
+      <input type="radio" name="q4" value="wrong"> Bohr<br>
+    </div>
+    <div class="question">
+      <p>5. What is the unit of rate constant for 1st order?</p>
+      <input type="radio" name="q5" value="correct"> s⁻¹<br>
+      <input type="radio" name="q5" value="wrong"> mol⁻¹·L·s⁻¹<br>
+    </div>
+    <button type="button" onclick="submitQuiz('extreme')">Submit</button>
+  </form>
+</div>
+
+<!-- 📊 Extreme Results -->
+<div id="extremeResultsPage" class="page">
+  <h2>📊 Extreme Level Results</h2>
+  <p id="extremeResults"></p>
+  <button onclick="goToPage('appreciation')">Continue</button>
+</div>
+
+<!-- 🎓 Appreciation Page -->
+<div id="appreciationPage" class="page">
+  <h1>🎓 That's Why We Call You Our Chemistry Teacher!</h1>
+  <p>Mr. Alok Srivastav, Sir Rutherford and all the great chemists would be proud of you.<br>
+    We are honored and grateful to be your students.</p>
+  <button onclick="goToPage('home')">Back to Home</button>
+</div>
+
+<script>
+  function goToPage(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(page + 'Page').classList.add('active');
+  }
+
+  function submitQuiz(level) {
+    const form = document.getElementById(level + 'Quiz');
+    const result = Array.from(form.querySelectorAll('input[type="radio"]:checked'))
+      .filter(input => input.value === 'correct').length;
+    const total = 5;
+    document.getElementById(level + 'Results').innerText = 
+      `You got ${result} out of ${total} correct.`;
+    goToPage(level + 'Results');
+  }
+</script>
+
+</body>
+</html>
